@@ -16,7 +16,7 @@ document.body.innerHTML=
 </select>
 <button id="submit" style="font-family:cursive;padding:20px;margin:30px;justify-content: center; gap: 10px;">submit</button>
 </div>
-<div id="result" style="margin: 20px auto; max-width: 600px; text-align: left;background-color:"#e6bedc""></div>`
+<div id="result" style="margin: 20px auto; max-width: 600px; text-align: left;background-color:#e6bedc"></div>`
 const btn= document.querySelector('#submit');
     btn.addEventListener('click',()=>{
 const name=document.querySelector('#name').value;
